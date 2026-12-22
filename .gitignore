@@ -1,0 +1,13 @@
+.venv/
+.env*
+__pycache__/
+*.py[cod]
+*.egg-info/
+logs/
+wandb/
+*.pt
+*.pth
+*.onnx
+*.npz
+*.mp4
+src/assets/robots/unitree_g1/xmls/assets/
