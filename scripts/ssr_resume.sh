@@ -18,6 +18,7 @@ if [[ ! -e "$dir/source_19999" ]]; then
   ln -s "$(realpath "$source_dir")" "$dir/source_19999"
 fi
 test "$dir/source_19999" -ef "$source_dir"
+bash scripts/setup.sh
 exec .venv/bin/python -u scripts/train.py "$task" \
   --agent.logger tensorboard --agent.resume True --agent.run-name "resume_$1" \
   --agent.load-run 'source_19999$' --agent.load-checkpoint 'model_19999[.]pt$' \

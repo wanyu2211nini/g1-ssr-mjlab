@@ -6,17 +6,12 @@ rsl-rl-lib==5.0.1
 numpy
 scipy
 torch==2.9.1
-tensordict
-tyro
-torchrunx
+torchvision==0.24.1
+tensordict==0.14.3
+tyro==1.0.17
+torchrunx==0.4.0
 onnx
 PyYAML
 tensorboard
 prettytable
 swanlab==0.10.3
-
-# Python 3.11. Install in .venv before running scripts/ssr_dsw.sh or scripts/ssr_resume.sh.
-# External training inputs from the matching Parkour MJLab checkout (4d10c8e):
-# src/assets/robots/unitree_g1/xmls/assets/
-# src/assets/motions/g1/parkour_motion_without_run_pelvis_no_high_step.npz
-# For resume only: set SSR_SOURCE to the directory containing model_19999.pt.
